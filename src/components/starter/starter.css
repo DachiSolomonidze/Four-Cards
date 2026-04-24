@@ -1,0 +1,25 @@
+section {
+  text-align: center;
+  color: #4d4f62;
+}
+
+.title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: 0.17px;
+}
+
+.title span {
+  font-weight: 300;
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.description {
+  opacity: 0.5;
+
+  font-size: 1.5rem;
+  line-height: 1.6rem;
+  letter-spacing: 0.1px;
+  margin-top: 1.3rem;
+}
